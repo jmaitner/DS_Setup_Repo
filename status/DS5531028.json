@@ -71,12 +71,12 @@
       "updated": null
     },
     "ebay": {
-      "state": "live",
+      "state": "pending",
       "id": "306965991999",
       "case_number": null,
       "issue": null,
       "notes": null,
-      "updated": "2026-06-22",
+      "updated": "2026-12-02",
       "url": "https://www.ebay.com/itm/Mario-Kart-Mario-Standard-Edition--/306965991999"
     },
     "target_plus": {
@@ -89,5 +89,5 @@
       "url": "https://www.target.com/p/-/-/A-1011704613"
     }
   },
-  "updated": "2026-07-14"
+  "updated": "2026-12-02"
 }

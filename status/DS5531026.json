@@ -71,12 +71,12 @@
       "updated": null
     },
     "ebay": {
-      "state": "live",
+      "state": "pending",
       "id": "306965991995",
       "case_number": null,
       "issue": null,
       "notes": null,
-      "updated": "2026-06-22",
+      "updated": "2026-12-02",
       "url": "https://www.ebay.com/itm/Luigi-s-Mansion-3-Collector-s-Edition--/306965991995"
     },
     "target_plus": {
@@ -89,5 +89,5 @@
       "url": "https://www.target.com/p/-/-/A-1011704602"
     }
   },
-  "updated": "2026-08-04"
+  "updated": "2026-12-02"
 }

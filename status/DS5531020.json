@@ -73,12 +73,12 @@
       "updated": null
     },
     "ebay": {
-      "state": "live",
+      "state": "pending",
       "id": "306965991989",
       "case_number": null,
       "issue": null,
       "notes": null,
-      "updated": "2026-06-22",
+      "updated": "2026-12-02",
       "url": "https://www.ebay.com/itm/Dark-Souls-Sif-the-Great-Grey-Wolf-SD-Standard-Edition--/306965991989"
     },
     "target_plus": {
@@ -91,5 +91,5 @@
       "url": "https://www.target.com/p/-/-/A-1011704606"
     }
   },
-  "updated": "2026-09-11"
+  "updated": "2026-12-02"
 }

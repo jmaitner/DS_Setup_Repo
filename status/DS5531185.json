@@ -73,23 +73,23 @@
       "updated": null
     },
     "ebay": {
-      "state": "live",
+      "state": "pending",
       "id": "306965992206",
       "case_number": null,
       "issue": null,
       "notes": null,
-      "updated": "2026-06-22",
+      "updated": "2026-12-02",
       "url": "https://www.ebay.com/itm/FiGGYZ-Yu-Gi-Oh-Slifer-the-Sky-Dragon-/306965992206"
     },
     "target_plus": {
-      "state": "live",
+      "state": "not_listed",
       "id": "1011704743",
       "case_number": null,
       "issue": null,
       "notes": null,
-      "updated": "2026-08-28",
+      "updated": "2026-12-02",
       "url": "https://www.target.com/p/-/-/A-1011704743"
     }
   },
-  "updated": "2026-08-28"
+  "updated": "2026-12-02"
 }

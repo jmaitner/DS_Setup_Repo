@@ -70,12 +70,12 @@
       "updated": null
     },
     "ebay": {
-      "state": "live",
+      "state": "pending",
       "id": "306965992035",
       "case_number": null,
       "issue": null,
       "notes": null,
-      "updated": "2026-06-22",
+      "updated": "2026-12-02",
       "url": "https://www.ebay.com/itm/The-Legend-of-Zelda-Breath-of-the-Wild-Link-Standard-edition--/306965992035"
     },
     "target_plus": {
@@ -88,5 +88,5 @@
       "url": "https://www.target.com/p/-/-/A-1011704656"
     }
   },
-  "updated": "2026-08-07"
+  "updated": "2026-12-02"
 }

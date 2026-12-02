@@ -79,14 +79,14 @@
       "updated": null
     },
     "target_plus": {
-      "state": "live",
+      "state": "not_listed",
       "id": "1011326542",
       "case_number": null,
       "issue": null,
       "notes": null,
-      "updated": "2026-08-28",
+      "updated": "2026-12-02",
       "url": "https://www.target.com/p/-/-/A-1011326542"
     }
   },
-  "updated": "2026-08-28"
+  "updated": "2026-12-02"
 }

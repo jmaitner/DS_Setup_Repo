@@ -70,12 +70,12 @@
       "updated": null
     },
     "ebay": {
-      "state": "live",
+      "state": "pending",
       "id": "306965992054",
       "case_number": null,
       "issue": null,
       "notes": null,
-      "updated": "2026-06-22",
+      "updated": "2026-12-02",
       "url": "https://www.ebay.com/itm/Yu-Gi-Oh-Dark-Magician-Blue-Variant-Standard-Edition-/306965992054"
     },
     "target_plus": {
@@ -88,5 +88,5 @@
       "url": "https://www.target.com/p/-/-/A-1011706822"
     }
   },
-  "updated": "2026-08-07"
+  "updated": "2026-12-02"
 }
