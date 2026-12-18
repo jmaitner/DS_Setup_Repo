@@ -86,7 +86,7 @@ DS#,Vendor,Product Name,Lifecycle,Amazon,Walmart 1P,Walmart 3P,TikTok Shop,Best 
 5531405,BLADEZ TOYS,Bladez Electronic Whack-A-Mole (Blue/Green),active,live,not_listed,not_listed,live,live,live,live,not_listed,live,live,0,7
 5531406,BLADEZ TOYS,Bladez TEK Lazer Tag (Red/Blue),active,not_listed,not_listed,not_listed,live,live,not_listed,live,not_listed,not_listed,not_listed,0,3
 5531407,BLADEZ TOYS,Harry Potter Activity Set,active,live,not_listed,not_listed,not_listed,live,live,live,not_listed,live,live,0,6
-5531408,BLADEZ TOYS,Harry Potter Creative Maker Kitz - Make Your Own Light Up Weasley Burrow,active,live,not_listed,not_listed,live,live,live,live,not_listed,live,live,0,7
+5531408,BLADEZ TOYS,Harry Potter Creative Maker Kitz - Make Your Own Light Up Weasley Burrow,active,pending,not_listed,not_listed,live,live,live,live,not_listed,live,live,0,6
 5531409,BLADEZ TOYS,Harry Potter Creative Maker Kitz - Make Your Own Light-Up Hogwarts,active,live,not_listed,not_listed,not_listed,live,live,live,not_listed,live,live,0,6
 5531410,BLADEZ TOYS,Harry Potter Creative Maker Kitz - Make Your Own Hogwarts Lanterns,active,live,not_listed,not_listed,not_listed,live,live,live,not_listed,live,live,0,6
 5531411,BLADEZ TOYS,Harry Potter Hogwarts Bumper Activity Set,active,not_listed,not_listed,not_listed,not_listed,live,not_listed,live,not_listed,live,live,0,4
@@ -233,7 +233,7 @@ DS#,Vendor,Product Name,Lifecycle,Amazon,Walmart 1P,Walmart 3P,TikTok Shop,Best 
 5531038,First 4 Figures,Okami: Shiranui PVC (Normal Pose) - Standard Edition,active,not_listed,not_listed,not_listed,not_listed,not_listed,not_listed,live,not_listed,not_listed,pending,0,1
 5531039,First 4 Figures,Ōkamiden - Chibiterasu PVC (Standard Edition),active,live,live,not_listed,live,live,not_listed,live,not_listed,pending,not_listed,0,5
 5531040,First 4 Figures,Persona 5 - Joker PVC,active,live,live,not_listed,not_listed,live,not_listed,live,not_listed,pending,not_listed,0,4
-5531041,First 4 Figures,Persona 5 - Joker PVC (Collector's Edition),active,live,live,not_listed,not_listed,not_listed,not_listed,live,not_listed,pending,live,0,4
+5531041,First 4 Figures,Persona 5 - Joker PVC (Collector's Edition),active,live,live,not_listed,not_listed,not_listed,not_listed,live,not_listed,pending,not_listed,0,3
 5531042,First 4 Figures,Sonic the Hedgehog - Sonic Adventure,active,live,live,not_listed,not_listed,live,not_listed,live,not_listed,pending,not_listed,0,4
 5531043,First 4 Figures,Sonic the Hedgehog - Sonic Adventure (Collector's Edition),active,live,live,not_listed,not_listed,not_listed,not_listed,live,not_listed,pending,not_listed,0,3
 5531044,First 4 Figures,Sonic The Hedgehog: Sonic (Collector's Edition),active,not_listed,live,not_listed,not_listed,live,not_listed,live,not_listed,pending,not_listed,0,3
@@ -423,7 +423,7 @@ DS#,Vendor,Product Name,Lifecycle,Amazon,Walmart 1P,Walmart 3P,TikTok Shop,Best 
 5531533,Headstart Inc,Toy Story Push N Play Vehicles,discontinued,not_listed,not_listed,not_listed,not_listed,not_listed,not_listed,live,not_listed,not_listed,pending,0,1
 5531534,Headstart Inc,Toy Story Buzz Lightyear Feature Plush with Projector Light,active,live,not_listed,not_listed,live,live,live,live,not_listed,live,live,0,7
 5531535,Headstart Inc,Disney Toddler Mickey Mouse Shape O’Clock Learning Toy,active,live,not_listed,not_listed,not_listed,live,live,live,not_listed,live,live,0,6
-5531536,Headstart Inc,Disney Toddler Learn & Play Mickey Mouse Plush,active,live,not_listed,not_listed,live,live,live,live,not_listed,live,live,0,7
+5531536,Headstart Inc,Disney Toddler Learn & Play Mickey Mouse Plush,active,live,not_listed,not_listed,live,pending,live,live,not_listed,live,live,0,6
 5531537,Headstart Inc,Disney Toddler Learn & Play Minnie Mouse Plush,active,live,not_listed,not_listed,live,pending,live,live,not_listed,live,live,0,6
 5531541,Headstart Inc,"Mermaid Magic 9"" Doll - Merlinda",active,live,not_listed,live,live,live,live,live,not_listed,live,live,0,8
 5531542,Headstart Inc,"Mermaid Magic 9"" Doll - Sasha",active,live,not_listed,live,live,live,live,live,not_listed,live,live,0,8
@@ -474,7 +474,7 @@ DS#,Vendor,Product Name,Lifecycle,Amazon,Walmart 1P,Walmart 3P,TikTok Shop,Best 
 5531512,KSM Toys,"LENA Eco Active Cement Mixer Toy Truck for Kids, Easy Grab Handle and Flip Open Cab, Super Sturdy Construction for Sanbox or indoor Action",active,not_listed,not_listed,not_listed,not_listed,not_listed,not_listed,live,not_listed,not_listed,not_listed,0,1
 5531513,KSM Toys,"Grip & Tricks Pro Finger Scooter Set for Kids | Mini Scooter Finger Set with Changeable Tires, Handlebar & Mini Fingerboards Accessories Finger Scooter Toys for Xtreme Sports Tricks & Stunts BLUE",active,not_listed,not_listed,not_listed,live,not_listed,not_listed,live,not_listed,live,not_listed,0,3
 5531514,KSM Toys,Grip & Tricks Mini Pro Skate Park X-TREM Rider Shop Set | Mini Skatepark for Fingers with Halfpipe Ramp & Skateboard Toys Set | Finger Toys BMX for Xtreme Sports Tricks & Stunts | (Multicolored),active,live,not_listed,not_listed,not_listed,live,live,live,not_listed,live,live,0,6
-5531515,KSM Toys,"Grip & Tricks Pro Mini Finger Scooter Set for Kids | Mini scooter finger With Changeable Tires, Handlebar & Mini Fingerboards Accessories  Finger Scooter Toys for Xtreme Sports Tricks & Stunts Green",active,not_listed,not_listed,not_listed,live,not_listed,not_listed,live,not_listed,pending,live,0,3
+5531515,KSM Toys,"Grip & Tricks Pro Mini Finger Scooter Set for Kids | Mini scooter finger With Changeable Tires, Handlebar & Mini Fingerboards Accessories  Finger Scooter Toys for Xtreme Sports Tricks & Stunts Green",active,not_listed,not_listed,not_listed,live,not_listed,not_listed,live,not_listed,pending,not_listed,0,2
 5531516,KSM Toys,"Grip & Tricks Pro Mini Finger Scooter Set for Kids | Mini Scooter Finger with Changeable Tires, Handlebar & Mini Fingerboards Accessories Finger Scooter Toys for Xtreme Sports Tricks & Stunts White",active,not_listed,not_listed,not_listed,live,not_listed,not_listed,live,not_listed,live,not_listed,0,3
 5531518,KSM Toys,RAMPS FOR FINGER SKATE - FUNBOX AND STAIRS - Fingerboard - Penny Board : Dimensions: 28 X 12 X 10 cm,active,not_listed,not_listed,not_listed,not_listed,not_listed,live,live,not_listed,not_listed,pending,0,2
 5531421,Smartivity,Food Body & Nutrition,active,not_listed,not_listed,not_listed,live,live,not_listed,not_listed,not_listed,pending,live,0,3
