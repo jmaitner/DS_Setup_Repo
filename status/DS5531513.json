@@ -4,12 +4,13 @@
   "lifecycle_note": null,
   "channels": {
     "amazon": {
-      "state": "not_listed",
-      "id": null,
+      "state": "live",
+      "id": "5531513",
       "case_number": null,
       "issue": null,
       "notes": null,
-      "updated": null
+      "updated": "2026-12-22",
+      "url": "https://www.amazon.com//dp/B07KFT8FQV"
     },
     "walmart_1p": {
       "state": "not_listed",
@@ -88,5 +89,5 @@
       "url": "https://www.target.com/p/-/-/A-1011861861"
     }
   },
-  "updated": "2026-08-28"
+  "updated": "2026-12-22"
 }
