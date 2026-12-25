@@ -73,12 +73,12 @@
       "updated": null
     },
     "ebay": {
-      "state": "live",
+      "state": "pending",
       "id": "307023010653",
       "case_number": null,
       "issue": null,
       "notes": null,
-      "updated": "2026-06-26",
+      "updated": "2026-12-25",
       "url": "https://www.ebay.com/itm/Mermaid-Magic-Accessory-Set-Merlinda-/307023010653"
     },
     "target_plus": {
@@ -91,5 +91,5 @@
       "url": "https://www.target.com/p/-/-/A-1012273122"
     }
   },
-  "updated": "2026-12-16"
+  "updated": "2026-12-25"
 }

@@ -72,12 +72,12 @@
       "updated": null
     },
     "ebay": {
-      "state": "live",
+      "state": "pending",
       "id": "307022930224",
       "case_number": null,
       "issue": null,
       "notes": null,
-      "updated": "2026-06-26",
+      "updated": "2026-12-25",
       "url": "https://www.ebay.com/itm/Disney-Toddler-Mickey-Mouse-Shape-O-Clock-Learning-Toy-/307022930224"
     },
     "target_plus": {
@@ -90,5 +90,5 @@
       "url": "https://www.target.com/p/-/-/A-1012273147"
     }
   },
-  "updated": "2026-11-17"
+  "updated": "2026-12-25"
 }
